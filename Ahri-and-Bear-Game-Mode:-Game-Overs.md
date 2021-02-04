@@ -7,7 +7,7 @@ The `EGameOverReason` enum defines the following values:
 |---|---|---|
 |`GO_AnimalCaught`|Animal Was Caught|Used when an animal is caught.|
 |`GO_AnimalsDead`|Animals Died|When both animals' hunger and thirst stats have been zeroed out.|
-|`GO_Victory`|Can be used for win conditions. Not currently used.|
+|`GO_Victory`|Can be used for win conditions.|Not currently used.|
 
 If you want to add a game over reason, you can add it to this enum. Please update this table afterwards, if possible.
 
